@@ -1,0 +1,10 @@
+TAMARINO v3
+-----------
+Abra a pasta tamarino_v3 no Arduino IDE (abra o arquivo tamarino_v3.ino; as outras abas aparecem sozinhas).
+Bibliotecas: Adafruit SSD1306 e Adafruit GFX.
+
+Ao ligar:  A = TAMARINO   |   B = OLHOS DE ROBO
+Voltar a esta escolha: segurar A + B por 2 segundos.
+
+Arquivos: tamarino_v3.ino (bichinho + jogos), escolha.ino (tela de escolha), olhos.ino (olhos de robo),
+          egg_frames.h, galeria.h, tv_frames.h
